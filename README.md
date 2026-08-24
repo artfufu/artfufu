@@ -1,6 +1,6 @@
 <h5 align="center">
   
-<br> guy who has 1 million noli skins
+<br> known as fufu or the guy who has 1 million noli skins
 <br>
 
 Do not expect replies. While online 24/7 i am not constantly *on-line* 
