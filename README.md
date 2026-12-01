@@ -6,4 +6,4 @@ im editing this. wow! shocking!
 
 [my tree since its the holiday season](https://colormytree.me/2026/01KBATX6CEQNZYV5P0K56WN7G2)
 
-Logged out of all socials for now
+Logged out of all socials
